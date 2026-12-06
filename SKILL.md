@@ -3,7 +3,7 @@ name: anti-algorithm-content-studio
 description: Write and refine short-form hooks and complete scripts using the full content-studio workflow plus anti-algorithm guidance. Use for fresh angles, less formulaic copy and deliberate variation across repeated briefs while preserving factual claims, voice and format.
 license: Personal and Internal Use License for original portions; upstream-derived guidance retains its license. See LICENSE and THIRD_PARTY_NOTICES.md.
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Content Studio
@@ -108,6 +108,15 @@ Check the actual output: the hook is complete or clearly partial; its structure 
 ## Anti-algorithm extension
 
 This separate edition preserves the complete base workflow above and appends a deliberate-variation pass. For creative generation or a request for fresher copy, also read [the anti-algorithm guidance](references/anti-algorithm.md) and [the variation workflow](references/variation-workflow.md). The base evidence rules, user-selected format, voice, facts and output scope take precedence over stylistic novelty.
+
+For new creative copy, apply these mandatory editing checks and read [creative quality](references/creative-quality.md) for the detailed gates and contrasting examples when available:
+
+- **Deliver something to the viewer.** Choose a concrete decision aid, usable question, demonstrable action, specific insight or intended emotional payoff, then make the body deliver it. A description of props moving or a production ending is not a takeaway by itself. Each beat must earn its runtime; do not pad to a duration target.
+- **Separate facts from useful proposals.** A sparse brief can support a recommended workflow or practical advice without supplying a real customer story or measured outcome. Label new recommendations as proposals where needed. Footage may illustrate a subject without proving every spoken point; do not invent what it shows or narrate its absence automatically.
+- **Keep copy natural and qualifications meaningful.** Put production constraints in notes or concise visible SAMPLE labels when appropriate, rather than spending the spoken script explaining the test setup. Keep any qualification the viewer needs to understand a claim accurately. If the required duration cannot be supported, shorten only when the target is approximate or permission allows; otherwise ask for an essential missing fact or explain the constraint outside the copy.
+- **Compare the substantive treatment.** For a fresh alternative, check the audience question, premise, development, evidence and payoff against available drafts. Different words, labels or staging can still repeat the same core idea. There is no required number of axes to change; a meaningful reason must fit the brief. Preserve an explicitly fixed idea or narrow refinement. Neither a helper result nor the model's own quality label certifies semantic difference or finished-copy usefulness.
+
+Before delivery, inspect the complete script and shots against the brief: identify the promised takeaway and the exact line or action that delivers it. Correct material factual, usefulness or requested-variation failures within scope. Headings, method labels, word counts and helper acceptance are supporting checks, not proof of the creative result. Keep evaluation rationale out of ordinary finished copy unless requested; unmeasured audience performance is not a reason to block an otherwise supported draft.
 
 Notice the obvious first treatment, then choose a different treatment for a reason grounded in this brief. Make options different in kind, not merely synonyms. Check whether a supposedly distinctive move is becoming your next habit. Vary the opening mechanism, story flow, detail focus or sentence rhythm only where the brief leaves those choices open.
 

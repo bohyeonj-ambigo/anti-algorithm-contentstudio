@@ -1,0 +1,28 @@
+# Verify writing behavior
+
+These tests cover two different surfaces: Python repeat-checking and model-generated creative work. Passing one does not establish the other.
+
+## Helper tests
+
+From this package folder, run:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -p test_variation.py -v
+```
+
+These isolated standard-library tests exercise helper behavior. They do not generate or assess scripts.
+
+## Creative regression run
+
+Use creative-regressions.json for the six sparse industry briefs and eight-script scope. It supplies requests, facts, available footage, limits and acceptance criteria, without expected wording. A model or assistant must actually follow SKILL.md to produce the drafts; reading the criteria alone is not a completed run. No paid model service is required by the package.
+
+1. Record the skill version or content hashes, model/host when known, exact brief and output. Keep generation artifacts outside the installed skill folder and repository. Preserve an earlier run when comparing revisions.
+2. Give a fresh writing context only the skill and raw fixture request/cases. Do not give it prior answers, reviewer findings or suggested fixes. Produce complete scripts using the skill normally.
+3. Review the actual outputs against the fixture acceptance. Where available and authorized, use a separate reviewer. A writer's own check must not be described as independent. For each case, point to the opening promise and the exact line or proposed action delivering the takeaway. Check facts and production constraints separately from usefulness.
+4. Review same-brief alternatives side by side and inspect the full set for repeated central moves. Identify what changed in audience question, useful lesson, evidence, development or payoff. A synonym swap, changed method label or reversed shot order is not sufficient evidence of a different idea.
+5. Optionally run the local text helper on creative copy only, using a new temporary --state-dir. Check and record each reviewed draft, then check one exact repeat as a positive control: distinct text returns 0, the repeat returns 1. Do not use normal generation history. Preserve result evidence outside the temporary state, then clean up only the temporary inputs and state created by this run.
+6. Report PASS, FAIL or UNKNOWN with reasons and artifact identity. A clear usefulness or semantic-repeat failure remains a failure even if formatting and helper checks pass. Correct material failures and rerun affected cases, followed by the related pair or cross-industry comparison. Do not replace or weaken the brief merely to obtain a passing result.
+
+For a revision comparison, retain the same facts, footage, limits, request and review criteria. State any changed setup or model. This small fixture can show behavior on these cases; it does not prove the instruction change caused an improvement, establish broad industry coverage, measure audience response or guarantee globally unique copy.
+
+These are maintenance tests, not mandatory steps for every ordinary writing request. Test instructions grant no publication, commit, account, paid-processing or messaging authority.

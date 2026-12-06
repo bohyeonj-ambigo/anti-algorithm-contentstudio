@@ -2,6 +2,8 @@
 
 A separate edition of the content-studio skill. It preserves the complete base writing and analysis workflow, then adds an anti-algorithm pass to avoid obvious first treatments, interchangeable phrasing and repeated creative moves.
 
+Version 1.1.0 adds an explicit creative-quality pass: deliver a useful or intended emotional payoff, make each beat earn its runtime, and compare the substantive purpose of alternatives. Facts and production constraints remain fixed. These are editing requirements, not a claim that the revision has passed behavioral testing.
+
 The original content-studio skill is unchanged. This package installs under a different name, so both can coexist.
 
 ## Download and use
@@ -63,10 +65,13 @@ anti-algorithm-content-studio/
     industry-library.md
     anti-algorithm.md
     variation-workflow.md
+    creative-quality.md
   scripts/
     variation.py
   tests/
     test_variation.py
+    creative-regressions.json
+    README.md
 ```
 
 No private datasets, account credentials or provider subscriptions are included or required. Reference-based video analysis needs media access or user-supplied evidence. Browsing and media capabilities depend on the assistant being used.
@@ -75,7 +80,13 @@ No private datasets, account credentials or provider subscriptions are included 
 
 The assistant checks the obvious default, chooses a creative treatment grounded in the brief, and compares it with available prior drafts. It can change an opening mechanism, story flow, detail focus or rhythm while keeping facts, approved voice and filming constraints fixed.
 
+For creative generation, read references/creative-quality.md alongside the appended checks in SKILL.md. A fresh alternative needs a meaningful difference in the question, premise, development, evidence or payoff that the brief supports. Reversed staging, new labels or new wording alone may repeat the same core idea; there is no mandatory number of method axes to change. An explicitly fixed idea or narrow refinement stays fixed.
+
+Sparse briefs can support concrete proposed advice without fabricated business history or outcomes. Production notes and concise SAMPLE labels can keep the spoken copy natural, while any qualification needed to understand a claim stays clear to the viewer. A short script still needs a delivered purpose. Duration is not filled with repeated facts or a description of the test setup; fixed minimums may require an essential missing detail or an explanation outside the copy.
+
 The optional Python helper suggests method combinations and checks text against a local history. It records hashes and method labels rather than raw drafts or briefs. The most recent 500 records support exact and near-text overlap checks; the most recent 20 plans guide method variation. Four-word overlap checking is not semantic originality or plagiarism detection. A human or model still needs to assess whether the treatment repeats.
+
+Check factual grounding, viewer usefulness and substantive variation separately before recording a new draft. A helper acceptance or the assistant's own PASS label does not certify those judgments. The helper implementation and its thresholds are unchanged in 1.1.0.
 
 Without local execution or storage, the same workflow runs as Markdown and uses the current conversation as its available history. It must not claim to remember other sessions or other users' drafts. Fixed user choices, exact source quotations and requested refinements take priority over novelty.
 
@@ -84,6 +95,10 @@ This reduces repetition; it cannot guarantee globally unique copy every time, in
 Read references/variation-workflow.md and run scripts/variation.py --help for local-history usage. No packages beyond the standard Python library are required. Use an isolated state directory for tests, demos and experiments so they do not become real generation history.
 
 Generated scripts are creative drafts. The skill does not establish repair outcomes, factual claims or audience performance without evidence, and does not grant permission to publish or spend money.
+
+## Maintaining the skill
+
+Use [the testing guide](tests/README.md) and its frozen behavioral briefs when evaluating a revision. Compare complete outputs against the same facts, constraints, promised takeaway and substantive-variation criteria. Unit tests cover the optional helper's mechanics, not finished-copy quality. An exact-repeat control checks literal duplicate detection only. Use independent review when available and authorized, and label self-review honestly otherwise. This maintenance workflow is not a required tool or full-suite run for each writing request. Revision 1.1.0's documentation changes do not themselves establish a behavioral PASS.
 
 ## License
 

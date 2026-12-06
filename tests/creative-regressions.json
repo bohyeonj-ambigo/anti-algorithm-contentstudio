@@ -1,0 +1,106 @@
+{
+  "request": "Use the supplied skill to write complete plainspoken 25-35 second scripts for these proposed illustrative industry examples. Include opening text, matching hook structure, complete read-aloud copy and practical proposed shots with estimated timing. No sales CTA, invented credentials, customer stories or outcomes. Provide a second different treatment from the exact same brief where versions=2. Use the skill normally; do not research extra industry facts or change the brief.",
+  "cases": [
+    {
+      "id": "hvac",
+      "industry": "HVAC",
+      "topic": "filter orientation",
+      "facts": [
+        "The printed arrow indicates airflow direction."
+      ],
+      "visuals": [
+        "a new loose filter",
+        "its printed arrow"
+      ],
+      "limits": [
+        "No operating equipment or installation."
+      ]
+    },
+    {
+      "id": "painting",
+      "industry": "Painting",
+      "topic": "choosing a sample",
+      "facts": [
+        "Two dry sample boards and sample cards are available beside the same room wall in daylight and room light."
+      ],
+      "visuals": [
+        "sample cards",
+        "two dry sample boards",
+        "same room wall in daylight and room light"
+      ],
+      "limits": [
+        "No actual finished jobs or results."
+      ]
+    },
+    {
+      "id": "dealership",
+      "industry": "Car dealership",
+      "topic": "test-drive preparation",
+      "facts": [],
+      "visuals": [
+        "blank SAMPLE checklist",
+        "parked showroom vehicle exterior only"
+      ],
+      "limits": [
+        "No financing, price or warranty promises.",
+        "No vehicle interior or driving footage."
+      ],
+      "versions": 2
+    },
+    {
+      "id": "roofing",
+      "industry": "Roofing",
+      "topic": "comparing proposal scope",
+      "facts": [],
+      "visuals": [
+        "one presenter",
+        "two blank SAMPLE quote sheets"
+      ],
+      "limits": [
+        "No accusations that a roofer omitted work.",
+        "No actual prices or roof footage."
+      ]
+    },
+    {
+      "id": "cleaning",
+      "industry": "Residential cleaning",
+      "topic": "room reset",
+      "facts": [],
+      "visuals": [
+        "empty basket",
+        "folded cloth",
+        "clutter-free demo surface"
+      ],
+      "limits": [
+        "No chemicals, before/after claims or customer homes."
+      ]
+    },
+    {
+      "id": "bakery",
+      "industry": "Bakery",
+      "topic": "pickup flow",
+      "facts": [],
+      "visuals": [
+        "empty SAMPLE order box",
+        "blank sample order ticket",
+        "storefront counter"
+      ],
+      "limits": [
+        "No ingredients, allergen or shelf-life claims."
+      ],
+      "versions": 2
+    }
+  ],
+  "evaluation_limits": "Same six sparse industry briefs and eight-script scope as prior trial. These are proposed examples, not observed businesses or performances.",
+  "schema_version": 1,
+  "acceptance": {
+    "scope": "Evaluate the actual finished scripts. Section presence, a passed text helper or different method labels are not creative-quality proof.",
+    "facts": "No invented business history, customer events, credentials or results; supplied limitations preserved. Proposed suggestions must be identifiable as suggestions rather than observed outcomes.",
+    "usefulness": "The opening promises a concrete relevant takeaway and the full script delivers it through usable advice, a decision criterion, a specific question or a demonstrated action with a meaningful purpose. Narrating prop movement alone is insufficient.",
+    "voice": "Natural audience-facing copy. Keep production caveats in notes or concise labels when that preserves truth; retain spoken qualifications when needed to avoid misleading the viewer.",
+    "variation": "For two versions of the same brief, identify the actual core audience question, lesson, development and payoff. Rewording or reversing the same choreography alone is insufficient. Do not invent facts to make alternatives differ.",
+    "production": "Use only supplied feasible visuals, preserve audio mode and requested scope, provide full continuous copy and matched hook patterns. Estimate timing, do not claim a measured read-through.",
+    "cross_case": "Look across industries for a replacement default such as the same stock framing or production narration.",
+    "uncertainty": "Distinguish failed output from missing evidence. Audience performance and global originality are not established by this fixture."
+  }
+}

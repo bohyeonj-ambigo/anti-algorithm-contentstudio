@@ -10,12 +10,13 @@ Choose only dimensions the user left open. For example, the same real roofing-pr
 
 ## Generation pass
 
-1. Identify the brief's most obvious interchangeable treatment without showing a deliberation transcript.
+1. Identify the viewer's intended takeaway and the brief's most obvious interchangeable treatment without showing a deliberation transcript. Read [creative quality](creative-quality.md) for the usefulness and substantive-variation gates.
 2. Compare available recent drafts and choose another grounded entry point or progression. If the current angle is fixed, vary delivery or evidence order instead of changing the subject.
-3. Draft the full requested deliverable using the base skill. Do not remove required sections or change the number of hooks to make the format look different.
+3. Draft the full requested deliverable using the base skill. Develop a useful or intended emotional payoff; every beat earns its runtime. Do not remove required sections or change the number of hooks to make the format look different.
 4. Compare substantive treatment: opening mechanism, angle, progression, key detail and ending. A paraphrase of the same script is not a new concept. Exact wording changes alone do not satisfy a request for a new direction.
-5. Check literal text overlap when the optional helper is available, then perform the base hook/alignment/payoff/factual checks.
-6. Save a local history entry for a reviewed new draft when the environment permits it. Return the requested content, not the helper's JSON or a novelty score.
+5. Apply the creative-quality editing pass to the actual copy: check facts, viewer usefulness and substantive variation separately. Move production caveats into notes or appropriate sample labels unless the viewer needs the qualification. Preserve material uncertainty and the requested duration constraints. Do not use a mechanical axis-change count or a self-assigned quality label as the verdict.
+6. Check literal text overlap when the optional helper is available. A distinct-text result does not establish a new core idea, delivered payoff or useful finished script; correct those independently before recording.
+7. Save a local history entry for a reviewed new draft only after the content checks above, when the environment permits it. Return the requested content, not the helper's JSON or a novelty score.
 
 For explicit repetitions, narrow refinements or verbatim quotations, skip the fresh-generation gate. Preserve what the user requested. Do not rewrite source evidence in analysis to make it novel.
 
