@@ -1,0 +1,105 @@
+# Anti-Algorithm Content Studio
+
+A separate edition of the content-studio skill. It preserves the complete base writing and analysis workflow, then adds an anti-algorithm pass to avoid obvious first treatments, interchangeable phrasing and repeated creative moves.
+
+The original content-studio skill is unchanged. This package installs under a different name, so both can coexist.
+
+## Download and use
+
+Download this repository as a ZIP and extract it. Keep the package together in a folder named anti-algorithm-content-studio.
+
+- In an assistant that supports skill folders, add the anti-algorithm-content-studio folder using that assistant's installation method.
+- In an assistant that accepts file uploads, attach SKILL.md and the relevant reference files, then ask it to follow the skill.
+- In an ordinary chat, paste SKILL.md as instructions. Its core workflow is self-contained; attach a relevant reference when deeper analysis is needed.
+
+Automatic skill discovery depends on the host application. A Markdown file cannot install itself into every assistant.
+
+## Try it
+
+Write a script:
+
+```text
+Use anti-algorithm-content-studio to write a 35-second educational video for a home-repair professional. Topic: a loose cabinet handle. Show the inspection and a gentle repair attempt, avoid guaranteed results and end without a sales CTA. Give me the spoken script, opening text and proposed shots. Use a different supported treatment from the drafts already available to you.
+```
+
+Generate hooks:
+
+```text
+Use anti-algorithm-content-studio to write five hooks for the following brief. Make them different in mechanism, not just synonyms. Keep the footage and factual claims within what I supply. Include a reusable structure for each hook.
+
+Audience: [recognizable audience or situation]
+Topic and takeaway: [brief]
+Available visuals and sound: [materials]
+Verified facts: [facts]
+```
+
+Analyze a reference:
+
+```text
+Use anti-algorithm-content-studio to analyze the attached video or supplied transcript. Keep speech, on-screen text, post caption and soundtrack separate. Extract the actual hook, derive a matching placeholder structure and build a reusable template covering the full supplied story. Label anything unobserved or incomplete. Preserve literal evidence; do not rewrite the source to make it novel.
+```
+
+Refine a draft:
+
+```text
+Use anti-algorithm-content-studio to tighten this script while preserving its meaning, uncertainty and voice. Return the entire revised script and a matching visual plan. Do not add credentials, results or a CTA. Keep the requested refinement narrow rather than changing the concept merely for novelty.
+
+[draft]
+```
+
+## Package contents
+
+```text
+anti-algorithm-content-studio/
+  SKILL.md
+  README.md
+  LICENSE
+  THIRD_PARTY_NOTICES.md
+  references/
+    personal-frameworks.md
+    script-workflow.md
+    source-analysis-prompt.md
+    analysis-calibration.md
+    industry-library.md
+    anti-algorithm.md
+    variation-workflow.md
+  scripts/
+    variation.py
+  tests/
+    test_variation.py
+```
+
+No private datasets, account credentials or provider subscriptions are included or required. Reference-based video analysis needs media access or user-supplied evidence. Browsing and media capabilities depend on the assistant being used.
+
+## How successive drafts differ
+
+The assistant checks the obvious default, chooses a creative treatment grounded in the brief, and compares it with available prior drafts. It can change an opening mechanism, story flow, detail focus or rhythm while keeping facts, approved voice and filming constraints fixed.
+
+The optional Python helper suggests method combinations and checks text against a local history. It records hashes and method labels rather than raw drafts or briefs. The most recent 500 records support exact and near-text overlap checks; the most recent 20 plans guide method variation. Four-word overlap checking is not semantic originality or plagiarism detection. A human or model still needs to assess whether the treatment repeats.
+
+Without local execution or storage, the same workflow runs as Markdown and uses the current conversation as its available history. It must not claim to remember other sessions or other users' drafts. Fixed user choices, exact source quotations and requested refinements take priority over novelty.
+
+This reduces repetition; it cannot guarantee globally unique copy every time, indefinitely different plans or better audience performance.
+
+Read references/variation-workflow.md and run scripts/variation.py --help for local-history usage. No packages beyond the standard Python library are required. Use an isolated state directory for tests, demos and experiments so they do not become real generation history.
+
+Generated scripts are creative drafts. The skill does not establish repair outcomes, factual claims or audience performance without evidence, and does not grant permission to publish or spend money.
+
+## License
+
+You may download and use the skill personally or inside your own business,
+including with an AI assistant. You may publish or sell original scripts
+created with it. You may not resell, redistribute, mirror or repackage the
+skill or its adaptations without prior written permission.
+
+Share the original repository link rather than copies of the skill. Public
+hosting still permits viewing and platform-native forks under the hosting
+terms; those rights are not overridden by this license.
+
+This is a source-available package with restricted reuse, not an open-source
+release. See LICENSE for the complete permissions, exceptions and conditions.
+
+The adapted guidance in references/anti-algorithm.md retains its upstream
+license, reproduced in THIRD_PARTY_NOTICES.md. Restrictions on the original
+base skill, integration and helper do not reduce those upstream permissions.
+Required attribution remains in that notice rather than generated copy.

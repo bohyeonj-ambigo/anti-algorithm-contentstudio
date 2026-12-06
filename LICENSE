@@ -1,0 +1,76 @@
+Personal and Internal Use License
+Version 1.0
+
+Copyright (c) 2026. All rights reserved except as expressly granted below.
+
+1. Scope
+
+The "Materials" are the skill instructions, prompts, reference documents,
+examples and other content supplied with this license. "You" means the
+individual or organization using the Materials. The copyright holder grants
+only the rights it is entitled to grant.
+
+2. Permitted use
+
+You may download, keep private copies of, install, run and privately adapt
+the Materials for your own personal use or your organization's internal
+business use. You may supply them to an AI service solely as needed to use
+the skill on your behalf, provided that you do not make them publicly
+available or authorize their resale or redistribution through that service.
+
+You may create, use, publish and sell resulting scripts and other original
+outputs. These output rights do not include a right to reproduce or share
+the skill instructions or a substantial portion of the Materials themselves.
+
+3. Restrictions
+
+Except as expressly permitted by sections 2 and 4, you may not, without
+prior written permission from the copyright holder:
+
+- Sell, resell, sublicense, rent or otherwise monetize the Materials,
+  whether unchanged, modified, translated or bundled with other materials.
+- Redistribute, republish, mirror, upload or otherwise provide the Materials
+  or adaptations of them to third parties, whether free of charge or paid.
+- Include the Materials in a public prompt collection, skill marketplace,
+  course, template pack, software product or service offered to third parties.
+- Remove or alter the copyright notice or this license in copies you retain.
+
+You may share a link to the original public repository so others can obtain
+their own copy under this license.
+
+4. Hosting-platform and legal exceptions
+
+Where the original repository is hosted publicly, this license does not
+override rights necessarily granted to the hosting provider or its users
+under the applicable hosting terms, including viewing and platform-native
+forking where those terms permit it. A platform-native fork does not grant
+additional rights to sell, sublicense or redistribute outside those terms.
+
+Nothing in this license restricts rights or exceptions that applicable law
+does not permit the copyright holder to restrict. This license does not
+claim exclusive ownership of general ideas, facts or methods.
+
+5. Reservation of rights and termination
+
+All rights not expressly granted are reserved. This is a source-available,
+restricted-use license, not an open-source license. The permissions granted
+to you terminate if you materially violate these terms. After termination,
+you must stop using the Materials and delete copies under your control,
+except to the extent applicable law or the hosting terms require otherwise.
+
+6. Disclaimer
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED
+BY LAW, THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM THE MATERIALS OR THEIR USE.
+
+7. Third-party materials
+
+The adapted guidance in references/anti-algorithm.md is excluded from the
+restricted-use terms above and retains the upstream license reproduced in
+THIRD_PARTY_NOTICES.md. Nothing in this license reduces the permissions
+granted for that upstream-derived material. The root skill, inherited base
+references, integration workflow, local variation helper and other original
+portions remain covered by sections 1 through 6 above.
