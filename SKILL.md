@@ -3,7 +3,7 @@ name: anti-algorithm-content-studio
 description: Write and refine short-form hooks and complete scripts using the full content-studio workflow plus anti-algorithm guidance. Use for fresh angles, less formulaic copy and deliberate variation across repeated briefs while preserving factual claims, voice and format.
 license: Personal and Internal Use License for original portions; upstream-derived guidance retains its license. See LICENSE and THIRD_PARTY_NOTICES.md.
 metadata:
-  version: "1.3.0"
+  version: "1.4.0"
 ---
 
 # Content Studio
@@ -108,6 +108,10 @@ Check the actual output: the hook is complete or clearly partial; its structure 
 ## Anti-algorithm extension
 
 This separate edition preserves the complete base workflow above and appends a deliberate-variation pass. For creative generation or a request for fresher copy, also read [the anti-algorithm guidance](references/anti-algorithm.md) and [the variation workflow](references/variation-workflow.md). The base evidence rules, user-selected format, voice, facts and output scope take precedence over stylistic novelty.
+
+For new creative briefs, honor an explicit funnel stage; otherwise infer it from the audience's current awareness or decision and the desired outcome. **Top** introduces a relevant problem or idea; **middle** helps people learn methods, options or tradeoffs; **bottom** helps them evaluate a particular provider's proof, process or fit. Industry, topic or a CTA alone cannot determine the stage; trust and price topics can serve different stages. When the inference is safe, proceed and state a brief assumption outside the copy only if material. If the goal is genuinely ambiguous, ask one focused batch of essential questions using the context already known; do not require funnel jargon or ask on every brief. Stage guides proof depth, pacing and CTA appropriateness, not a fixed length, compulsory CTA or all five trust questions. Preserve educational, quiet, direct, source-analysis and narrow-edit scope.
+
+For bottom-funnel content helping a customer evaluate a company, use [trust scripts](references/trust-scripts.md). Default to one customer concern, answered early through actual company behavior, its evidence and what it means for the customer. Distinguish observed proof, company-supplied claims and proposed illustrations; do not invent practices or imply unsupported competitive superiority. Ask for essential missing facts in one batch or use clearly unresolved functional placeholders. This conditional mode preserves quiet formats, narrow edits and literal source analysis; it does not add an automatic sales CTA.
 
 For new creative copy, apply these mandatory editing checks and read [creative quality](references/creative-quality.md) for the detailed gates and contrasting examples when available:
 

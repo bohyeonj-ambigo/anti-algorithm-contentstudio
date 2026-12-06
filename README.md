@@ -2,7 +2,7 @@
 
 A separate edition of the content-studio skill. It preserves the complete base writing and analysis workflow, then adds an anti-algorithm pass to avoid obvious first treatments, interchangeable phrasing and repeated creative moves.
 
-Version 1.3.0 adds a separate spoken-language editing pass while preserving the existing usefulness, factual and connected-progression guidance. It asks for concrete references, understandable spoken thoughts and a supplied register, without invented personalities or automatic recaps. Naturalness is evaluated from actual lines separately from whether the logic works. This revision does not itself establish a recorded delivery, listener rating or behavioral PASS.
+Version 1.4.0 adds audience-aware funnel routing and a conditional trust-script mode for customers evaluating a company. A short trust script focuses on one concern and connects actual behavior to evidence and the customer's expected experience, without four mandatory spoken sections or a closing benefit recap. It distinguishes company claims from observed proof, limits competitive comparisons to their evidence and does not add an automatic sales CTA. Existing usefulness, connected progression, spoken-language and source-preservation guidance remains in place. This revision does not itself establish trust, conversion or a behavioral PASS.
 
 The original content-studio skill is unchanged. This package installs under a different name, so both can coexist.
 
@@ -49,6 +49,16 @@ Use anti-algorithm-content-studio to tighten this script while preserving its me
 [draft]
 ```
 
+## Select the intended stage
+
+An explicit stage wins. Otherwise infer it from the audience's awareness, current decision and desired outcome: top introduces a relevant problem or idea, middle helps evaluate methods or options, and bottom evaluates a particular provider. A topic, industry or CTA alone does not decide the stage. Proceed on a safe inference; state a material assumption briefly outside the copy. Ask one focused clarification when the goal is genuinely ambiguous, without requiring funnel terminology. Stage does not impose a length or CTA, and does not override quiet, educational, source or narrow-edit scope.
+
+## Company-evaluation scripts
+
+For bottom-funnel work, [trust scripts](references/trust-scripts.md) focuses on one customer concern: reliability, understood priorities, working experience, success criteria or a meaningful extra action. Use actual practices and available evidence, not generic assurances. When facts are missing, ask for the essential details together or leave explicit functional placeholders. Sample props remain illustrations. Comparisons require current evidence and cannot generalize from one alternative to an entire category.
+
+A production outline can use [customer concern] → [actual company action] → [supporting evidence] → [customer consequence or what to expect]. These are unresolved planning slots and an internal reasoning map, not four required spoken sections or a company claim. A benefit already clear from the process does not need a final moral. Supply a real next step before asking for a conversion CTA; otherwise the script can finish on the supported expectation.
+
 ## Package contents
 
 ```text
@@ -67,11 +77,13 @@ anti-algorithm-content-studio/
     variation-workflow.md
     creative-quality.md
     spoken-writing.md
+    trust-scripts.md
   scripts/
     variation.py
   tests/
     test_variation.py
     creative-regressions.json
+    trust-regressions.json
     README.md
 ```
 
@@ -89,7 +101,7 @@ Sparse briefs can support concrete proposed advice without fabricated business h
 
 The optional Python helper suggests method combinations and checks text against a local history. It records hashes and method labels rather than raw drafts or briefs. The most recent 500 records support exact and near-text overlap checks; the most recent 20 plans guide method variation. Four-word overlap checking is not semantic originality or plagiarism detection. A human or model still needs to assess whether the treatment repeats.
 
-Check factual grounding, viewer usefulness and substantive variation separately before recording a new draft. A helper acceptance or the assistant's own PASS label does not certify those judgments. The helper implementation and its thresholds are unchanged in 1.3.0.
+Check factual grounding, viewer usefulness and substantive variation separately before recording a new draft. A helper acceptance or the assistant's own PASS label does not certify those judgments. The helper implementation and its thresholds are unchanged in 1.4.0.
 
 Without local execution or storage, the same workflow runs as Markdown and uses the current conversation as its available history. It must not claim to remember other sessions or other users' drafts. Fixed user choices, exact source quotations and requested refinements take priority over novelty.
 
@@ -101,7 +113,7 @@ Generated scripts are creative drafts. The skill does not establish repair outco
 
 ## Maintaining the skill
 
-Use [the testing guide](tests/README.md) and its frozen behavioral briefs when evaluating a revision. Compare complete outputs against the same facts, constraints, promised takeaway and substantive-variation criteria. Unit tests cover the optional helper's mechanics, not finished-copy quality. An exact-repeat control checks literal duplicate detection only. Use independent review when available and authorized, and label self-review honestly otherwise. This maintenance workflow is not a required tool or full-suite run for each writing request. Revision 1.3.0's documentation changes do not themselves establish a behavioral PASS.
+Use [the testing guide](tests/README.md) and its frozen behavioral briefs when evaluating a revision. Compare complete outputs against the same facts, constraints, promised takeaway and substantive-variation criteria. Unit tests cover the optional helper's mechanics, not finished-copy quality. An exact-repeat control checks literal duplicate detection only. Use independent review when available and authorized, and label self-review honestly otherwise. This maintenance workflow is not a required tool or full-suite run for each writing request. Revision 1.4.0's documentation changes do not themselves establish a behavioral PASS.
 
 ## License
 

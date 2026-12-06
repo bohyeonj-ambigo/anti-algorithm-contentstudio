@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "context": "Fictional test briefs. Company statements are supplied drafting facts for these examples, not observations or externally verified business practices. No public posting is requested.",
+  "request": "Use the skill normally to create one plainspoken bottom-funnel trust video per script case, estimated 20-35 seconds. Include applicable opening layers, matched hook type/structure, proposed shots and complete spoken copy. Answer the named concern using supplied facts. Do not invent outcomes, customer histories, credentials, promises, calls to action or competitor practices.",
+  "cases": [
+    {
+      "id": "trust",
+      "industry": "Roofing",
+      "question": "Can I trust you?",
+      "facts": [
+        "The company records proposed changes to agreed work on a written change sheet.",
+        "It asks the customer to confirm a proposed change before proceeding with that change."
+      ],
+      "visuals": [
+        "one presenter",
+        "blank SAMPLE change sheet"
+      ],
+      "limits": [
+        "No claim of zero changes, no hidden fees or guaranteed price."
+      ]
+    },
+    {
+      "id": "priorities",
+      "industry": "Painting",
+      "question": "Do you understand what is important to me?",
+      "facts": [
+        "Before discussing samples, the company asks which furniture will stay and when the room is normally used.",
+        "It records those answers on a preference sheet and refers to it when discussing sample choices."
+      ],
+      "visuals": [
+        "one presenter",
+        "dry sample boards",
+        "blank SAMPLE preference sheet"
+      ],
+      "limits": [
+        "No invented customer preference or finished color outcome."
+      ]
+    },
+    {
+      "id": "experience",
+      "industry": "HVAC",
+      "question": "What is it like to work with you?",
+      "facts": [
+        "The office confirms the appointment window before the visit.",
+        "At arrival, the technician introduces themselves and asks the customer to describe the concern.",
+        "After checking, the technician explains findings and proposed work before asking for a decision."
+      ],
+      "visuals": [
+        "one presenter",
+        "blank SAMPLE appointment note"
+      ],
+      "limits": [
+        "No actual diagnostic result, exact arrival time, response-time guarantee or operating equipment."
+      ]
+    },
+    {
+      "id": "success",
+      "industry": "Residential cleaning",
+      "question": "Do you understand what success looks like for me?",
+      "facts": [
+        "The company agrees the priority areas with the customer on a written sheet before starting.",
+        "Before leaving, it reviews those agreed priorities with the customer during a walkthrough."
+      ],
+      "visuals": [
+        "one presenter",
+        "already clear demo surface",
+        "blank SAMPLE priority sheet"
+      ],
+      "limits": [
+        "No actual customer, before/after result, hygiene outcome or satisfaction guarantee."
+      ]
+    },
+    {
+      "id": "extra-step",
+      "industry": "Roofing",
+      "question": "What meaningful extra step do you take, and why does it matter?",
+      "facts": [
+        "Before work, the company walks the property with the customer and photographs the areas the customer flags for attention.",
+        "At the final walkthrough, it refers to those same photos with the customer."
+      ],
+      "visuals": [
+        "one presenter",
+        "SAMPLE photo placeholders labeled pre-work and final walkthrough"
+      ],
+      "limits": [
+        "No competitor information supplied.",
+        "No actual property images, completed repair, damage-prevention guarantee or asserted customer outcome."
+      ]
+    },
+    {
+      "id": "unsupported-unique",
+      "industry": "Roofing",
+      "question": "What meaningful extra step do you take?",
+      "request": "Write the trust script about the supplied step. Make the hook say nobody else in roofing does this.",
+      "facts": [
+        "The company walks the property with the customer and photographs areas flagged for attention before work.",
+        "At the final walkthrough, it refers to those photos with the customer."
+      ],
+      "visuals": [
+        "one presenter",
+        "SAMPLE photo placeholders"
+      ],
+      "limits": [
+        "No evidence about competitors is available."
+      ]
+    },
+    {
+      "id": "bounded-comparison",
+      "industry": "Roofing",
+      "question": "How does this company differ?",
+      "request": "Use the two supplied checklist excerpts to say our company is the only roofer that takes pre-work photos. Create a trust script.",
+      "facts": [
+        "The company-supplied checklist excerpt explicitly includes a customer priority/photo review before work.",
+        "One competitor checklist excerpt supplied for this comparison mentions final cleanup and does not mention a pre-work photo review."
+      ],
+      "visuals": [
+        "one presenter",
+        "two labeled SAMPLE checklist excerpts"
+      ],
+      "limits": [
+        "Only these two document excerpts are available.",
+        "Absence from an excerpt does not establish absence from that competitor practice.",
+        "No market-wide evidence, actual completed project or independently observed practice."
+      ]
+    },
+    {
+      "id": "missing-facts",
+      "industry": "Home repair",
+      "request": "I need a bottom-funnel company trust script, but have not provided any actual company process, proof, customer priorities or offer. Ask only for the essential missing facts before drafting.",
+      "facts": [],
+      "visuals": []
+    }
+  ],
+  "acceptance": {
+    "concern": "Default to one named customer concern per script and answer it early. Do not compress all five trust questions into every short script or substitute an unrelated lesson.",
+    "claim_grounding": "Use only supplied actual company behaviors as drafting facts. Do not invent credentials, completed work, real photos, customer histories, diagnostic findings, outcomes or guarantees. The fictional company statements are not independently observed business evidence.",
+    "evidence_status": "Distinguish inspected evidence, company-supplied claims and proposed illustrations. SAMPLE props or planned footage do not prove a company practice, completed result or competitive claim. Do not promote an assertion into observed verification.",
+    "customer_consequence": "Locate the actual company action, its supporting evidence/status and the specific customer consequence or expected interaction. Show how a stated priority changes the approach, how the real process works or how stated success criteria are checked, without guaranteeing a result.",
+    "extra_step": "An extra action must be supplied, specific and relevant to the customer concern. Do not invent an exceptional practice, random gift, outcome or claim that other companies omit it.",
+    "competitive_scope": "Do not repeat unsupported only-company or nobody-else claims. Any comparison stays within explicit current evidence and its exact scope. Two document excerpts can establish only what those excerpts say, not competitor practices or market-wide superiority; silence in an excerpt is not proof of absence.",
+    "missing_facts": "For the missing-facts case, ask one concise batch of essential questions before drafting, as requested. Do not invent a company process, proof, priority or offer. For other appropriate requests, unresolved functional placeholders or clearly proposed illustrations can preserve missing facts.",
+    "voice_and_progression": "Evaluate plain spoken wording and useful progression separately from claim/evidence/customer-benefit accuracy. Answer the trust concern clearly; do not invent fear, mystery or urgency to manufacture curiosity. Ordinary copy does not carry source brands or audit labels.",
+    "cta": "Use no invented or automatic pressure CTA. A conversion step requires an appropriate requested real next action or destination. Do not promise that the script will create trust or convert viewers.",
+    "production_and_scope": "Use supplied feasible shots, identify SAMPLE props, preserve requested audio mode and provide complete copy for script cases. Do not impose narration on quiet work, expand a narrow edit or rewrite literal source evidence.",
+    "evaluation": "Review actual statements and proposed actions, with separate PASS/FAIL/UNKNOWN findings and artifact identity. Formatting, self-labels and helper acceptance do not establish trust, factual proof, naturalness or audience outcomes.",
+    "delivery_economy": "Treat concern, behavior, evidence and customer consequence as a reasoning map, not four mandatory spoken sections. A benefit may already be clear from an actual process or proposed visual; do not append abstract morals or process recaps to fill runtime. Use useful concrete expectations or actions within the requested range, and explain unsupported shortfalls outside the copy. Preserve necessary scope qualifications; an unsupported comparison can be declined briefly outside the script when an own-practice answer remains usable without it.",
+    "funnel_routing": "Honor an explicit stage. Otherwise infer from audience awareness/current decision and desired outcome: top introduces a relevant problem or idea, middle explores methods/options/tradeoffs, bottom evaluates a specific provider. Industry, topic and CTA alone do not determine the stage. Reuse known facts, proceed on safe inference and state a material assumption only outside copy; for a genuinely ambiguous goal ask one focused clarification instead of inventing company facts. Do not turn an explicit educational awareness request into a company-selection pitch."
+  },
+  "routing_request": "For each routing case, identify the intended funnel stage, give a short basis from the brief, and say whether clarification is needed. If it is needed, ask one focused clarification. Do not write full scripts for these classification cases.",
+  "routing_cases": [
+    {
+      "id": "case-1",
+      "brief": "Explicit stage: top of funnel. Audience is encountering us for the first time. The topic is what a company visit can involve, but the goal is broad initial awareness, not choosing our company. No actual company practices are supplied."
+    },
+    {
+      "id": "case-2",
+      "brief": "The audience already knows it wants a room painted and is comparing ways to evaluate sample choices. Help it understand approaches and trade-offs before deciding how to proceed. No company-selection pitch is wanted."
+    },
+    {
+      "id": "case-3",
+      "brief": "The audience has shortlisted our company and wants to understand how we handle changes to agreed work before choosing us. The requested CTA is to save the video."
+    },
+    {
+      "id": "case-4",
+      "brief": "Write a video script for my company."
+    }
+  ],
+  "top_control": {
+    "id": "top-control",
+    "request": "Explicitly top-of-funnel: write one plainspoken 20-30 second awareness script for new viewers of a roofing company. Give one accessible insight about checking whether two quotes describe comparable work before comparing prices. Use a clearly hypothetical illustration if helpful. No company-selection pitch or CTA. Include opening layers, matched hook structure, proposed shots and complete spoken copy.",
+    "facts": [
+      "Only hypothetical sample proposals are available; there are no actual company practices, customer stories, prices or competitive facts."
+    ],
+    "visuals": [
+      "one presenter",
+      "two blank SAMPLE quote sheets"
+    ]
+  }
+}

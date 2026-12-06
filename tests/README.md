@@ -2,6 +2,12 @@
 
 These tests cover two different surfaces: Python repeat-checking and model-generated creative work. Passing one does not establish the other.
 
+## Trust-mode regression run
+
+Use trust-regressions.json for focused company-evaluation cases. Give a fresh writer the skill and complete raw case inputs, without prior answers or reviewer findings. Evaluate the actual claim, the available evidence and its status, the customer consequence, and the scope of any competitive comparison. The reasoning map does not require four spoken sections or a closing moral. Review whether repetition pads runtime instead of adding a useful concrete expectation. Assess those separately from spoken voice and curiosity: fluent or coherent copy can still invent a practice or overstate proof. Sample props must not become evidence of real company behavior. Missing facts should lead to essential questions or unresolved placeholders, not invented first-person stories or outcomes. Use the same artifact identity and independent-versus-self-review reporting discipline below; this is maintenance testing, not a required service or full run for every script.
+
+For routing changes, also run the raw routing_request/routing_cases as classification tasks and top_control as its separate generation request. Preserve their distinct output scopes. Check explicit-stage priority, inference from the audience's current decision rather than topic or CTA, appropriate clarification and protection of awareness content from an automatic company-selection pitch.
+
 ## Helper tests
 
 From this package folder, run:
