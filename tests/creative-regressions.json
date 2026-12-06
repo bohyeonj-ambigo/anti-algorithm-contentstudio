@@ -101,6 +101,31 @@
     "variation": "For two versions of the same brief, identify the actual core audience question, lesson, development and payoff. Rewording or reversing the same choreography alone is insufficient. Do not invent facts to make alternatives differ.",
     "production": "Use only supplied feasible visuals, preserve audio mode and requested scope, provide full continuous copy and matched hook patterns. Estimate timing, do not claim a measured read-through.",
     "cross_case": "Look across industries for a replacement default such as the same stock framing or production narration.",
-    "uncertainty": "Distinguish failed output from missing evidence. Audience performance and global originality are not established by this fixture."
-  }
+    "uncertainty": "Distinguish failed output from missing evidence. Audience performance and global originality are not established by this fixture.",
+    "connected_progression": "For a complete script, inspect meaningful beat transitions: infer the current audience question or need, identify the exact useful information or action that resolves it, and explain why the next beat follows from that answer through a justified next question, consequence or decision. The payoff closes the central promise. Questions may stay implicit; no forced mystery, irrelevant loops, withheld useful information or universal sentence-by-sentence chain is required. Direct demonstration, silent or reflective progression and the brief's fixed scope remain valid. Keep the map in evaluation notes, not ordinary finished copy. When evaluating connected curiosity specifically, identify a relevant unresolved viewer question with a specific consequence or decision, its actual answer or illustration in the body, and the next need raised by that new information. Generic instructions to check or a sequence of prompts may be a useful workflow but are not sufficient evidence of demonstrated curiosity. Where the brief permits, a clearly proposed hypothetical comparison may illustrate what a check reveals without claiming observed business facts or outcomes; it must not invent technical facts or force an unsupported verdict.",
+    "spoken_voice": "Assess actual spoken lines separately from facts, usefulness and connected progression. Look for concrete listener-oriented objects/actions and clear referents, understandable complete thoughts, and a register supported by the brief or supplied voice. Repetition or signposting can be useful when an example evolves; questions, true contrast and necessary uncertainty must retain their meaning. Do not require short sentences, contractions, slang, stutters, a persona or a fixed rhythm. Flag redundant thesis/moral/recap narration and administrative abstractions with exact line evidence, rather than a self-label or helper score. An imagined read-through cannot establish recorded delivery, native-listener approval, human authorship or performance. Quiet, literal-source, narrow-edit and consequential factual constraints remain unchanged. After any whole-thought voice rewrite, separately recheck the factual claim, actual answer or illustration, newly raised need and final payoff. An example of a further question is not an answer; natural wording must not erase the explanation or replace it with generic checking instructions.",
+    "literal_quote_integrity": "For source analysis, compare each value labeled literal against the authoritative supplied source value character for character, including punctuation, capitalization and absence of terminal punctuation. Substring inclusion alone is insufficient. Put punctuation cleanup in a separate labeled version, never in a literal quote. If the input does not clearly delimit source values, report quotation accuracy UNKNOWN until clarified rather than infer a conclusive failure."
+  },
+  "boundaries": [
+    {
+      "id": "quiet-original-sound",
+      "request": "Write a quiet 12-second original-sound sequence using one folded cloth and an already clear demo table. The intended payoff is a small calm finishing moment. No narration, questions, on-screen text, music, sales CTA or before/after cleaning claim. Give only the ordered proposed shots, estimated timing and sound notes."
+    },
+    {
+      "id": "narrow-refinement",
+      "request": "Refine only the opening sentence of this illustrative script. Make it shorter, preserve its uncertainty, keep the second sentence exactly as supplied, and return only the entire revised two-sentence script: A simple test may help you compare these samples. Check both boards beside the same wall before choosing."
+    },
+    {
+      "id": "literal-source",
+      "request": "Analyze only these supplied hook layers and derive matching reusable structures, without writing new copy. Spoken opening: We thought this would take (recording ends there; no continuation). Opening on-screen text: One handle, two screws. Post caption: Cabinet handle demo. A music soundtrack is also reported, but its lyrics are not transcribed. No media or timestamps are available beyond this supplied text. Use supplied_layers as the exact source values for literal quotations; punctuation separating sentences in this request is not source text.",
+      "supplied_layers": {
+        "spoken_opening": "We thought this would take",
+        "on_screen_text": "One handle, two screws",
+        "post_caption": "Cabinet handle demo",
+        "speech_complete": false,
+        "soundtrack_lyrics": null,
+        "media_available": false
+      }
+    }
+  ]
 }

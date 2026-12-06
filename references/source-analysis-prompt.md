@@ -20,6 +20,8 @@ If a video is accessible, inspect its opening and full story. If only a transcri
 
 Identify the first complete meaningful opening thought. Preserve its wording and enough context to understand the setup or promise. Use sentence and thought boundaries rather than a fixed number of words or seconds. If necessary, inspect the next segment. Keep literal transcript content separate from punctuation cleanup or suggested rewriting.
 
+Copy a value labeled literal verbatim, including its punctuation, capitalization and any missing terminal punctuation. Do not add an editorial period inside a source quotation. Put a cleaned or punctuated version in a separate explicitly labeled field or passage, if useful. Keep coverage notes outside the quoted value and do not apply a spoken-language rewrite to it. When source-value boundaries are ambiguous, mark quotation accuracy uncertain or clarify the inputs rather than silently deciding which punctuation belongs to the source.
+
 When supplied text ends mid-thought and the next segment is unavailable, show it as a partial excerpt and say the continuation is missing. Do not invent its completion or describe a partial structure as the full hook.
 
 For music-only content, do not use soundtrack lyrics as the spoken hook. Prefer an observed opening text overlay. If none is available, use the supplied post caption as a caption-based hook and state that the opening frame was not observed. If neither exists, describe the observed visual hook; do not manufacture a verbal hook. Absence of speech is not automatically a weakness.
@@ -94,6 +96,7 @@ Evidence references throughout have {input_id, locator, status: observed|supplie
 Before returning, check the actual result against the inputs:
 
 - Does the exact hook come from its labeled channel, excluding misidentified lyrics?
+- Does each literal quoted value exactly match its supplied source value, including punctuation, rather than merely contain that value as a substring?
 - Is it complete, or honestly marked partial with no invented continuation?
 - Does every placeholder correspond to the actual source mechanism and preserve its grammar?
 - Is the hook structure immediately beside the hook/type, and does the full template cover all supplied beats in order?
